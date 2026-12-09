@@ -48,3 +48,8 @@ dependencies = [
     # "speechbox>=0.2.1",
     "pymysql>=1.2.4",
 ]
+
+[tool.uv.workspace]
+members = [
+    "neural_networks",
+]
