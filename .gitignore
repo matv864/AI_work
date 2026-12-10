@@ -18,5 +18,8 @@ data/
 # my temp
 temp/
 None/
-
 raw-img/
+*.o
+*.parquet
+
+

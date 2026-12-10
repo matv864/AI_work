@@ -47,6 +47,8 @@ dependencies = [
     # "tf-keras>=2.20.1",
     # "speechbox>=0.2.1",
     "pymysql>=1.2.4",
+    "pyspark>=4.3.0",
+    "findspark>=2.0.1",
 ]
 
 [tool.uv.workspace]

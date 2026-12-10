@@ -21,6 +21,7 @@ dependencies = [
     { name = "black", extra = ["jupyter"] },
     { name = "clipboard" },
     { name = "colorama" },
+    { name = "findspark" },
     { name = "ipykernel" },
     { name = "ipynb" },
     { name = "ipywidgets" },
@@ -34,6 +35,7 @@ dependencies = [
     { name = "pandoc" },
     { name = "pymysql" },
     { name = "pyppeteer" },
+    { name = "pyspark" },
     { name = "ruff" },
     { name = "sympy" },
     { name = "tabulate" },
@@ -44,6 +46,7 @@ requires-dist = [
     { name = "black", extras = ["jupyter"], specifier = ">=25.1.0" },
     { name = "clipboard", specifier = ">=0.0.4" },
     { name = "colorama", specifier = ">=0.4.6" },
+    { name = "findspark", specifier = ">=2.0.1" },
     { name = "ipykernel", specifier = ">=6.29.5" },
     { name = "ipynb", specifier = ">=0.5.1" },
     { name = "ipywidgets", specifier = ">=8.1.7" },
@@ -57,6 +60,7 @@ requires-dist = [
     { name = "pandoc", specifier = ">=2.4" },
     { name = "pymysql", specifier = ">=1.2.4" },
     { name = "pyppeteer", specifier = ">=2.0.0" },
+    { name = "pyspark", specifier = ">=4.3.0" },
     { name = "ruff", specifier = ">=0.11.7" },
     { name = "sympy", specifier = ">=1.14.0" },
     { name = "tabulate", specifier = ">=0.9.0" },
@@ -561,6 +565,15 @@ source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/20/b5/23b216d9d985a956623b6bd12d4086b60f0059b27799f23016af04a74ea1/fastjsonschema-2.21.2.tar.gz", hash = "sha256:b1eb43748041c880796cd077f1a07c3d94e93ae84bba5ed36800a33554ae05de", size = 374130, upload-time = "2025-08-14T18:49:36.666Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/cb/a8/20d0723294217e47de6d9e2e40fd4a9d2f7c4b6ef974babd482a59743694/fastjsonschema-2.21.2-py3-none-any.whl", hash = "sha256:1c797122d0a86c5cace2e54bf4e819c36223b552017172f32c5c024a6b77e463", size = 24024, upload-time = "2025-08-14T18:49:34.776Z" },
+]
+
+[[package]]
+name = "findspark"
+version = "2.0.1"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/41/86/445e2b90fff1efc0858512102ff78746a04c1a4a9c1d3fa9e4650c11a000/findspark-2.0.1.tar.gz", hash = "sha256:aa10a96cb616cab329181d72e8ef13d2dc453b4babd02b5482471a0882c1195e", size = 5284, upload-time = "2022-02-11T08:02:07.669Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/a4/cb/7d2bb508f4ca00a043fd53e8156c11767799d3f534bf451a0942211d5def/findspark-2.0.1-py2.py3-none-any.whl", hash = "sha256:e5d5415ff8ced6b173b801e12fc90c1eefca1fb6bf9c19c4fc1f235d4222e753", size = 4446, upload-time = "2022-02-11T08:02:06.567Z" },
 ]
 
 [[package]]
@@ -1807,6 +1820,15 @@ wheels = [
 ]
 
 [[package]]
+name = "py4j"
+version = "0.10.9.9"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/38/31/0b210511177070c8d5d3059556194352e5753602fa64b85b7ab81ec1a009/py4j-0.10.9.9.tar.gz", hash = "sha256:f694cad19efa5bd1dee4f3e5270eb406613c974394035e5bfc4ec1aba870b879", size = 761089, upload-time = "2025-01-15T03:53:18.624Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/bd/db/ea0203e495be491c85af87b66e37acfd3bf756fd985f87e46fc5e3bf022c/py4j-0.10.9.9-py2.py3-none-any.whl", hash = "sha256:c7c26e4158defb37b0bb124933163641a2ff6e3a3913f7811b0ddbe07ed61533", size = 203008, upload-time = "2025-01-15T03:53:15.648Z" },
+]
+
+[[package]]
 name = "pycparser"
 version = "3.0"
 source = { registry = "https://pypi.org/simple" }
@@ -1880,6 +1902,15 @@ sdist = { url = "https://files.pythonhosted.org/packages/df/fe/6d0bbf58c8e9348f7
 wheels = [
     { url = "https://files.pythonhosted.org/packages/3d/ee/fb2757a38025421fd3844a0ed0a230b78c9c04a66355024436cf3005a70c/pyppeteer-2.0.0-py3-none-any.whl", hash = "sha256:96f4c574fb36f1d15e02746303ab742b98941f0da58337187e7c1d2ef982adea", size = 82891, upload-time = "2024-02-18T03:02:41.989Z" },
 ]
+
+[[package]]
+name = "pyspark"
+version = "4.3.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "py4j" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/46/b2/4e28aaffe28db4745ac5df3ee9115719c1b5da5cce4106bee99c82d1eb2c/pyspark-4.3.0.tar.gz", hash = "sha256:e8c517948eff7088a7aa07449aa8eafa4a15a8d50319de2525a6fd26622476c6", size = 455910862, upload-time = "2026-10-30T15:30:57.079Z" }
 
 [[package]]
 name = "python-dateutil"
